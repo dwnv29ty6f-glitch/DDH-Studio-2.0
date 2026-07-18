@@ -1,0 +1,9 @@
+{
+  "name": "DDH Studio 2.0",
+  "short_name": "DDH Studio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e1e1e",
+  "theme_color": "#1e1e1e",
+  "icons": []
+}
